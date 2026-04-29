@@ -1,0 +1,12 @@
+torch
+torchvision
+segmentation-models-pytorch
+albumentations
+torchmetrics
+opencv-python
+rasterio
+matplotlib
+pandas
+numpy
+tqdm
+kaggle

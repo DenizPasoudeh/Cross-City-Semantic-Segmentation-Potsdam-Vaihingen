@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Data and downloads
+data/
+datasets/
+isprs_downloads/
+isprs_organized/
+isprs_processed/
+*.zip
+*.rar
+*.7z
+
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+
+# Colab outputs
+outputs/
+isprs_outputs/
+
+# Kaggle credentials
+kaggle.json
+access_token
+
+# OS files
+.DS_Store
+Thumbs.db
